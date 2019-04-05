@@ -8,4 +8,4 @@
 
 **Description:** Various incidents of violence as reported by the Congo Research Group, and Human Rights Watch. See the [about page](https://kivusecurity.org/about/project) of the Kivu Security Tracker for more information
 
-**Notes:** To-be-completed later
+**Notes:** Data from source comes in a not-quite perfect geoJson format, meaning it can't be directly loading into the map with the ability to view the variables, because there are a lot of nested variables which the mapbox layer features can't read ([they are working on that](https://github.com/mapbox/mapbox-gl-js/issues/2434)). To correct for this, the no-so-geoJson was converted to a csv using this [JSON-to-CSV converter](http://convertcsv.com/json-to-csv.htm). Then in Excel we modified the column headers to include the standard Long/Lat info, and removed a number of unused columns to reach a much more manageable state. The [local csv copy](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/kivu_security.csv) referenced above is the output of these changes.
