@@ -4,7 +4,7 @@
 
 **Data Link (JSON):** [https://kivusecurity.nyc3.cdn.digitaloceanspaces.com/production-incidents-api.json](https://kivusecurity.nyc3.cdn.digitaloceanspaces.com/production-incidents-api.json)
 
-**Local Copy (CSV):** [https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/kivu_security.csv](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/kivu_security.csv)
+**Local Copy (geoJson):** [https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/kivu_security.geojson](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/kivu_security.geojson)
 
 **Description:** Various incidents of violence as reported by the Congo Research Group, and Human Rights Watch. See the [about page](https://kivusecurity.org/about/project) of the Kivu Security Tracker for more information
 
