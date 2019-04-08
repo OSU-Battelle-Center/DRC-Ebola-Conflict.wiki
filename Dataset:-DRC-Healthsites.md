@@ -4,7 +4,7 @@
 
 **Data Link (geoJson):** [https://data.humdata.org/dataset/104bfeb2-f102-4770-90a7-fc8372b488f0/resource/eea74020-28b0-460f-95aa-450d70bb3d85/download/democratic-republic-of-the-congo.geojson](https://data.humdata.org/dataset/104bfeb2-f102-4770-90a7-fc8372b488f0/resource/eea74020-28b0-460f-95aa-450d70bb3d85/download/democratic-republic-of-the-congo.geojson)
 
-**Local Copy (CSV):** N/A
+**Local Copy (geoJson):** [https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/drc-healthsites.geojson](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/drc-healthsites.geojson)
 
 **Description:** This dataset shows the list of operating health facilities. Attributes included: Name,Nature of Facility, Activities, Lat, Long.
 
