@@ -1,5 +1,5 @@
 # Site Assessment - North Kivu
-![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/site_assesment_1.png)
+![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/site_assesment_30.png)
 **Host:** [Internation Organization for Migration (IOM) Displacement Site](https://displacement.iom.int/)
 
 **Data Link (XLSX):** [https://displacement.iom.int/system/tdf/datasets/Nord_kivu_Site_Assessment_Dec_2018_Round_30.xlsx?file=1&type=node&id=5035](https://displacement.iom.int/system/tdf/datasets/Nord_kivu_Site_Assessment_Dec_2018_Round_30.xlsx?file=1&type=node&id=5035)
