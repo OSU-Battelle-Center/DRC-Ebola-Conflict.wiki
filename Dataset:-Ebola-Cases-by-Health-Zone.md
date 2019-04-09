@@ -1,4 +1,5 @@
 # Ebola Cases by Health Zone
+### NOT MAPPED YET
 ![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/ebola_case_data.png)<br/>
 **Host:** [Humanitarian Data Exchange (HDX)](https://data.humdata.org/dataset/ebola-cases-and-deaths-drc-north-kivu)
 
@@ -10,4 +11,4 @@
 
 The data in the dataset is manually extracted from the Ebola epidemic situation reports issued by the DRC Ministry of Health.
 
-**Notes:** Data from source comes in as a CSV file, and needs to be joined with the file containing the polygons for each associated Health Zone
+**Notes:** Data from source comes in as a CSV file, and needs to be joined with the file containing the polygons for each associated Health Zone.
