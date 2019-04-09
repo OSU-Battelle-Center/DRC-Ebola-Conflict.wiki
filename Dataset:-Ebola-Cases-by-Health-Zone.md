@@ -4,7 +4,7 @@
 
 **Data Link (CSV):** [https://docs.google.com/spreadsheets/d/e/2PACX-1vSrr9DRaC2fXzPdmOxLW-egSYtxmEp_RKoYGggt-zOKYXSx4RjPsM4EO19H7OJVX1esTtIoFvlKFWcn/pub?gid=1564028913&single=true&output=csv](https://docs.google.com/spreadsheets/d/e/2PACX-1vSrr9DRaC2fXzPdmOxLW-egSYtxmEp_RKoYGggt-zOKYXSx4RjPsM4EO19H7OJVX1esTtIoFvlKFWcn/pub?gid=1564028913&single=true&output=csv)
 
-**Local Copy (geoJson):**
+**Local Copy (geoJson):** [https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/case_data.geojson](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Data/case_data.geojson)
 
 **Description:** This Ebola epidemic dataset contains figures on the Ebola cases, deaths and cures in the North Kivu Ebola outbreak of August 2018 in the Democratic Republic of the Congo (DRC).
 
