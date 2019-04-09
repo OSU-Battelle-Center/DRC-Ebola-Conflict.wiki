@@ -3,7 +3,7 @@
 This site utilizes data from a number of sources. In order to effectively manage the data, and maintain a clean website, we have created the following workflow for new datasets that is outlined below.
 
 ### 1. Data Ingestion/Review
-When a dataset is identified as potentially useful to the DRC Ebola Conflict map, a data card is created in the team's Trello to track its progress from ingestion to visualization. It is at this point that initial research should be conducted on the data including how it was collected, who collected it, how detailed is it, and how it might be useful for further analysis. 
+When a dataset is identified as potentially useful to the DRC Ebola Conflict map, a data card is created in the team's Trello to track its progress from ingestion to visualization. It is at this point that initial research should be conducted on the data including how it was collected, who collected it, how detailed it is, and how it might be useful for further analysis. 
 ### 2. Data Conversion
 The ideal dataset for us to plot on the map is the geoJson format. Many datasets usually come in as XLSX, CSV, JSON, or other forms, so we have developed a standard pipeline to get datasets into this format. 
 ![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/Data%20Conversion.png)<br/>
