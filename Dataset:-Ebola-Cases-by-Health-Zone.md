@@ -16,7 +16,7 @@ The data in the dataset is manually extracted from the Ebola epidemic situation 
 ## Part 2: Health Zone polygons
 **Host:** [Humanitarian Data Exchange (HDX)](https://data.humdata.org/dataset/democratic-republic-of-congo-health-boundaries)
 
-**Data Link (geoJson):** [https://opendata.arcgis.com/datasets/815dfe56234044f6927ffb7b1b67dee3_2.geojson](https://opendata.arcgis.com/datasets/815dfe56234044f6927ffb7b1b67dee3_2.geojson)
+**Data Link (geoJson):** [https://opendata.arcgis.com/datasets/815dfe56234044f6927ffb7b1b67dee3_1.geojson](https://opendata.arcgis.com/datasets/815dfe56234044f6927ffb7b1b67dee3_1.geojson)
 
 **Local Copy (geoJson):**
 
