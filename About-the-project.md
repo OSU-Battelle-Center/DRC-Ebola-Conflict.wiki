@@ -11,3 +11,9 @@ In the `Dataset Wiki` pages to the right we share information on where each data
 
 ### How to Load
 Open `index.html` file in Web Browser (Google Chrome or Firefox preferred)
+
+Step-by-step instructions:
+1. Go to the [DRC-Ebola-Conflict](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict) Repository
+2. Click the green **Clone or download** button then select **Download Zip**
+3. Uncompress the Zip file on your desktop
+4. Open the `index.html` file in your Web Browser (Google Chrome or Firefox preferred)
