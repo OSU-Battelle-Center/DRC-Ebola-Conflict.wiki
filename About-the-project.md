@@ -4,9 +4,7 @@ The Democratic Republic of the Congo is experiencing the largest [Ebola outbreak
 
 The objective of this project is to establish a single, open-sourced geospatial tool that houses all data relevant to the outbreak response.
 
-This project is an open-source effort to view several variables at play in the Nord-Kivu Region where violence is adding to the risk for Ebola outbreak. In this Wiki we describe how our site is built and maintained, as well as data context and sources.
-
-and provide info on where the data is coming from that is used on our site.
+This project is an open-source effort to view several variables at play in the Nord-Kivu Region where violence is adding to the risk for Ebola outbreak. In this Wiki we describe how our site is built and maintained, and provide information on data sources and context.
 
 ### Referenced Data
 In the `Dataset Wiki` pages to the right we share information on where each dataset is from, how it is collected, and how it is modified to load in the browser. We will provide links wherever possible to sources of each dataset, and store local copies of the data when necessary.
