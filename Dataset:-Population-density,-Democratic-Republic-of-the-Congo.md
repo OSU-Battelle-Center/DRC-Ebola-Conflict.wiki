@@ -1,3 +1,7 @@
+# Population Density (2018)
+
+![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/population.png)
+
 Host: Facebook
 
 Data Link: https://data.humdata.org/dataset/highresolutionpopulationdensitymaps
