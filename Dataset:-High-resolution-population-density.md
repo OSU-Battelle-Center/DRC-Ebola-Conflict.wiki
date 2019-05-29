@@ -1,8 +1,8 @@
-# Population Density (2018)
+# High resolution population density for the DRC, Rwanda, Burundi and Uganda.
 
 ![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/population.png)
 
-**Host:** Facebook
+**Host:** Facebook/Columbia University’s Center for International Earth Science Information Network
 
 **Data Link:** [https://data.humdata.org/dataset/highresolutionpopulationdensitymaps-cod](https://data.humdata.org/dataset/highresolutionpopulationdensitymaps-cod)
 
