@@ -1,4 +1,4 @@
-# Kivu Security
+# Violent conflict in the region
 ![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/kivu_security.png)
 **Host:** [Kivu Security Map](https://kivusecurity.org/map#)
 
