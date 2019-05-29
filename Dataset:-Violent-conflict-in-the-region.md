@@ -1,6 +1,6 @@
 # Violent conflict in the region
 ![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/kivu_security.png)
-**Host:** [Kivu Security Map](https://kivusecurity.org/map#)
+**Host:** [Kivu Security Tracker](https://kivusecurity.org/map#)
 
 **Data Link (JSON):** [https://kivusecurity.nyc3.cdn.digitaloceanspaces.com/production-incidents-api.json](https://kivusecurity.nyc3.cdn.digitaloceanspaces.com/production-incidents-api.json)
 
