@@ -1,5 +1,4 @@
 # Ebola Cases by Health Zone
-### NOT MAPPED YET
 ![](https://github.com/OSU-Battelle-Center/DRC-Ebola-Conflict/blob/master/Images/ebola_case_data.png)<br/>
 
 ## Part 1: Ebola Case Data per Health Zone
