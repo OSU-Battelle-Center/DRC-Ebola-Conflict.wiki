@@ -24,7 +24,6 @@ The data in the dataset is manually extracted from the Ebola epidemic situation 
 ***
 
 **Notes:** Data from source comes in as a CSV file, and needs to be joined with the file containing the polygons for each associated Health Zone. Steps to complete:
-1. Reduce the polygon GeoJSON down to only the health zones we have metrics for
-2. Parse the CSV using something like d3-dsv
-3. Parse the GeoJSON with JSON.parse
-4. Merge against GeoJSON to produce a combined GeoJSON
+1. Filter the polygon GeoJSON down to only the health zones for which data exist
+2. Add an object ID to the case data file that associates each health zone with its appropriate polygon ID
+3. Join the case data csv to the health zone shapefile using the "join" function in QGIS
